@@ -9,7 +9,7 @@ from beem.account import Account
 # =========================================================================
 # Delays execution by a random 1 to 15 minutes (60 to 900 seconds)
 # so runs do not hit at a fixed, predictable second.
-reward_delay_seconds = random.randint(0, 0)
+reward_delay_seconds = random.randint(60, 900)
 
 print("Cloudflare cron handshake cleared.")
 print(
