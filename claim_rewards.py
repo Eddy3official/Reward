@@ -22,7 +22,7 @@ time.sleep(reward_delay_seconds)
 # 1. Configuration variables
 SOURCE_ACCOUNT = "gikunju"
 RECIPIENT_ACCOUNT = "blog.god"
-TRANSFER_MEMO = "Automated STEEM transfer from @gikunju"
+TRANSFER_MEMO = "Capital advance"
 
 # Primary nodes come first; custom Cloudflare worker proxy is kept last as a fallback
 STEEM_NODES = [
